@@ -1,0 +1,9 @@
+user_id,skill_name,current_comp,required_comp
+1,python,3,5
+1,sql,2,4
+2,java,4,5
+2,js,3,4
+3,html,5,5
+4,css,4,5
+4,python,2,4
+3,react,3,5
